@@ -1,0 +1,10 @@
+# build output
+vita/build/
+*.vpk
+*.self
+eboot.bin
+build/
+
+# editor / OS cruft
+.DS_Store
+*.swp
